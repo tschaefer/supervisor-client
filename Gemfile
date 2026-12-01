@@ -22,7 +22,7 @@ gem 'rspec', '~> 3.13.0'
 # linting
 gem 'rubocop', '~> 1.93.0'
 gem 'rubocop-rake', '~> 0.7.1'
-gem 'rubocop-rspec', '~> 3.10.2'
+gem 'rubocop-rspec', '~> 3.11.0'
 gem 'webmock', '~> 3.42.0'
 
 # git
