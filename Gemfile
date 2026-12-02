@@ -23,7 +23,7 @@ gem 'rspec', '~> 3.13.0'
 gem 'rubocop', '~> 1.93.0'
 gem 'rubocop-rake', '~> 0.7.1'
 gem 'rubocop-rspec', '~> 3.11.0'
-gem 'webmock', '~> 3.42.0'
+gem 'webmock', '~> 4.0.0'
 
 # git
 gem 'overcommit', '~> 0.76.0'
